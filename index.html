@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>&#25968;&#24863;&#21551;&#33945;</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div id="feedback-overlay" class="feedback-overlay" style="display:none;">
+    <span class="feedback-emoji" id="feedback-emoji"></span>
+  </div>
+
+    <div id="page-home" class="page active">
+    <div class="home-header">
+      <div class="home-title">&#25968;&#24863;&#21551;&#33945;</div>
+    </div>
+
+    <div class="section-block home-intro-section">
+      <div class="section-title">&#31532;&#19968;&#38454;&#27573;&#65306;&#25968;&#24863;&#21551;&#33945;</div>
+      <div class="section-sub">&#36866;&#21512; 3-4 &#23681;&#23567;&#26379;&#21451;</div>
+      <div class="game-grid">
+        <button class="game-btn color-yellow" onclick="goTo('numobj')">&#25968;&#29289;&#23545;&#24212; <span class="emoji-deco">&#129513;</span></button>
+        <button class="game-btn color-yellow" onclick="goTo('count')">&#25968;&#19968;&#25968; <span class="emoji-deco">&#128290;</span></button>
+        <button class="game-btn color-yellow" onclick="goTo('compare')">&#25968;&#23383;&#22823;&#23567; <span class="emoji-deco">&#9878;&#65039;</span></button>
+        <button class="game-btn color-yellow" onclick="goTo('fill')">&#25968;&#23383;&#22635;&#31354; <span class="emoji-deco">&#128221;</span></button>
+        <button class="game-btn color-yellow" onclick="goTo('shape')">&#35748;&#35782;&#22270;&#24418; <span class="emoji-deco">&#128994;</span></button>
+        <button class="game-btn color-yellow" onclick="goTo('pattern')">&#25214;&#35268;&#24459; <span class="emoji-deco">&#128257;</span></button>
+        <button class="game-btn color-yellow" onclick="goTo('classify')">&#23398;&#20250;&#20998;&#31867; <span class="emoji-deco">&#129530;</span></button>
+        <button class="game-btn color-yellow" onclick="goTo('space')">&#31354;&#38388;&#26041;&#20301; <span class="emoji-deco">&#128205;</span></button>
+        <button class="game-btn color-yellow" onclick="goTo('order')">&#25490;&#25490;&#24207; <span class="emoji-deco">&#128207;</span></button>
+      </div>
+    </div>
+
+    <div class="section-block home-panel">
+      <div class="section-title section-title-sky">&#30334;&#25968;&#26495; <span class="title-age">(&#36866;&#21512;4-7&#23681;&#23567;&#26379;&#21451;)</span></div>
+      <div class="module-grid home-module-grid">
+        <button class="module-card module-card-sky home-module-card" type="button" onclick="openHundredModule('count')"><span class="module-card-label">&#25351;&#35835;&#25968;&#25968;</span><span class="module-card-side">&#128290;</span></button>
+        <button class="module-card module-card-sky home-module-card" type="button" onclick="openHundredModule('home')"><span class="module-card-label">&#25968;&#23383;&#22238;&#23478;</span><span class="module-card-side">&#127968;</span></button>
+        <button class="module-card module-card-sky home-module-card" type="button" onclick="openHundredModule('order')"><span class="module-card-label">&#25968;&#23383;&#25490;&#24207;</span><span class="module-card-side">&#128221;</span></button>
+        <button class="module-card module-card-sky home-module-card" type="button" onclick="openHundredModule('rowcol')"><span class="module-card-label">&#25968;&#23383;&#25214;&#35268;&#24459;</span><span class="module-card-side">&#128257;</span></button>
+        <button class="module-card module-card-sky home-module-card" type="button" onclick="openHundredModule('neighbor')"><span class="module-card-label">&#30456;&#37051;&#25968;</span><span class="module-card-side">&#8596;&#65039;</span></button>
+        <button class="module-card module-card-sky home-module-card" type="button" onclick="openHundredModule('rowcol')"><span class="module-card-label">&#34892;&#19982;&#21015;&#35268;&#24459;</span><span class="module-card-side">&#128202;</span></button>
+        <button class="module-card module-card-sky home-module-card" type="button" onclick="openHundredModule('arith')"><span class="module-card-label">&#30334;&#25968;&#26495;&#21152;&#20943;</span><span class="module-card-side">&#10133;</span></button>
+        <button class="module-card module-card-sky home-module-card" type="button" onclick="openHundredModule('beforeafter')"><span class="module-card-label">&#21069;&#21518;&#25968;&#32451;&#20064;</span><span class="module-card-side">&#127919;</span></button>
+        <button class="module-card module-card-sky home-module-card" type="button" onclick="openHundredModule('beforeafter')"><span class="module-card-label">&#36328;10&#25968;</span><span class="module-card-side">&#128287;</span></button>
+        <button class="module-card module-card-sky home-module-card" type="button" onclick="openHundredModule('skip')"><span class="module-card-label">&#36339;&#30528;&#25968;</span><span class="module-card-side">&#129433;</span></button>
+      </div>
+    </div>
+
+    <div class="section-block home-panel">
+      <div class="section-title section-title-orange">&#31639;&#30424; <span class="title-age">(&#36866;&#21512;4-7&#23681;&#23567;&#26379;&#21451;)</span></div>
+      <div class="module-grid home-module-grid">
+        <button class="module-card module-card-abacus home-module-card" type="button" onclick="openAbacusModule('count')"><span class="module-card-label">&#27491;&#25968;&#20592;&#25968;</span><span class="module-card-side">&#129518;</span></button>
+        <button class="module-card module-card-abacus home-module-card" type="button" onclick="openAbacusModule('recognize')"><span class="module-card-label">&#19968;&#30524;&#35782;&#25968;</span><span class="module-card-side">&#128065;</span></button>
+        <button class="module-card module-card-abacus home-module-card" type="button" onclick="openAbacusModule('nextprev')"><span class="module-card-label">&#25509;&#30528;&#25968;</span><span class="module-card-side">&#128290;</span></button>
+        <button class="module-card module-card-abacus home-module-card" type="button" onclick="openAbacusModule('decompose')"><span class="module-card-label">&#25968;&#30340;&#20998;&#35299;</span><span class="module-card-side">&#129504;</span></button>
+        <button class="module-card module-card-abacus home-module-card" type="button" onclick="openAbacusModule('compose')"><span class="module-card-label">&#25968;&#30340;&#21512;&#25104;</span><span class="module-card-side">&#9989;</span></button>
+        <button class="module-card module-card-abacus home-module-card" type="button" onclick="openAbacusModule('beforeafter')"><span class="module-card-label">&#25214;&#24207;&#25968;</span><span class="module-card-side">&#8596;&#65039;</span></button>
+        <button class="module-card module-card-abacus home-module-card" type="button" onclick="openAbacusModule('skip')"><span class="module-card-label">&#32676;&#35745;&#25968;</span><span class="module-card-side">&#127925;</span></button>
+        <button class="module-card module-card-abacus home-module-card" type="button" onclick="openAbacusModule('add')"><span class="module-card-label">&#31639;&#30424;&#21152;&#27861;</span><span class="module-card-side">&#10133;</span></button>
+        <button class="module-card module-card-abacus home-module-card" type="button" onclick="openAbacusModule('subtract')"><span class="module-card-label">&#31639;&#30424;&#20943;&#27861;</span><span class="module-card-side">&#10134;</span></button>
+        <button class="module-card module-card-abacus home-module-card" type="button" onclick="openAbacusModule('mental')"><span class="module-card-label">&#21548;&#31639;&#25253;&#25968;</span><span class="module-card-side">&#127911;</span></button>
+      </div>
+    </div>
+
+    <div class="section-block home-stage2-section">
+      <div class="section-title section-title-orange">&#31532;&#20108;&#38454;&#27573;&#65306;10 &#20197;&#20869;&#21152;&#20943;&#27861;</div>
+      <div class="section-sub">&#36866;&#21512; 4-5 &#23681;&#23567;&#26379;&#21451;</div>
+      <div class="game-grid home-orange-grid">
+        <button class="game-btn color-orange home-orange-btn" onclick="openStage2Arithmetic('add', 5)">5&#20197;&#20869;&#30340;&#21152;&#27861; <span class="emoji-deco">&#10133;</span></button>
+        <button class="game-btn color-orange home-orange-btn" onclick="openStage2Arithmetic('subtract', 5)">5&#20197;&#20869;&#30340;&#20943;&#27861; <span class="emoji-deco">&#10134;</span></button>
+        <button class="game-btn color-orange home-orange-btn" onclick="openStage2Arithmetic('add', 10)">10&#20197;&#20869;&#30340;&#21152;&#27861; <span class="emoji-deco">&#127818;</span></button>
+        <button class="game-btn color-orange home-orange-btn" onclick="openStage2Arithmetic('subtract', 10)">10&#20197;&#20869;&#30340;&#20943;&#27861; <span class="emoji-deco">&#9986;&#65039;</span></button>
+        <button class="game-btn color-orange home-orange-btn" onclick="openStage2Tree('compose', 5)">&#25968;&#30340;&#21512;&#25104; <span class="emoji-deco">&#127775;</span></button>
+        <button class="game-btn color-orange home-orange-btn" onclick="openStage2Tree('decompose', 5)">&#25968;&#30340;&#20998;&#35299; <span class="emoji-deco">&#128257;</span></button>
+      </div>
+    </div>
+
+    <div class="section-block home-panel">
+      <div class="section-title section-title-pink">&#31532;&#19977;&#38454;&#27573;&#65306;20&#20197;&#20869;&#21152;&#20943;&#27861; <span class="title-age">(&#36866;&#21512;5-6&#23681;&#23567;&#26379;&#21451;)</span></div>
+      <div class="module-grid home-module-grid">
+        <button class="module-card module-card-pink home-module-card" type="button" onclick="openStage3Module('ten-decompose')"><span class="module-card-label">&#21313;&#30340;&#20998;&#35299;</span><span class="module-card-side">&#129519;</span></button>
+        <button class="module-card module-card-pink home-module-card" type="button" onclick="openStage3Module('ten-arith')"><span class="module-card-label">10&#21152;&#20943;&#20010;&#20301;&#25968;</span><span class="module-card-side">&#129504;</span></button>
+        <button class="module-card module-card-pink home-module-card" type="button" onclick="openStage3Module('make-ten')"><span class="module-card-label">&#20945;&#21313;&#27861;</span><span class="module-card-side">&#129504;</span></button>
+        <button class="module-card module-card-pink home-module-card" type="button" onclick="openStage3Module('balance-ten')"><span class="module-card-label">&#30772;&#21313;&#27861;</span><span class="module-card-side">&#129668;</span></button>
+        <button class="module-card module-card-pink home-module-card" type="button" onclick="openStage3Module('flat-ten')"><span class="module-card-label">&#24179;&#21313;&#27861;</span><span class="module-card-side">&#128184;</span></button>
+        <button class="module-card module-card-pink home-module-card" type="button" onclick="openStage3Module('twenty-arith')"><span class="module-card-label">20&#20197;&#20869;&#21152;&#20943;&#27861;</span><span class="module-card-side">&#127919;</span></button>
+      </div>
+    </div>
+
+    <div class="section-block home-panel">
+      <div class="section-title section-title-purple">&#35748;&#35782;&#26102;&#38388; <span class="title-age">(&#36866;&#21512;5-8&#23681;&#23567;&#26379;&#21451;)</span></div>
+      <div class="module-grid home-module-grid">
+        <button class="module-card module-card-purple home-module-card" type="button" onclick="openTimeModule('hour')"><span class="module-card-label">&#25972;&#28857;</span><span class="module-card-side">&#128343;</span></button>
+        <button class="module-card module-card-purple home-module-card" type="button" onclick="openTimeModule('half')"><span class="module-card-label">&#21322;&#28857;</span><span class="module-card-side">&#129504;</span></button>
+        <button class="module-card module-card-purple home-module-card" type="button" onclick="openTimeModule('five')"><span class="module-card-label">&#22823;&#26684;&#26102;&#38388;</span><span class="module-card-side">&#128342;</span></button>
+        <button class="module-card module-card-purple home-module-card" type="button" onclick="openTimeModule('random')"><span class="module-card-label">&#38543;&#26426;&#26102;&#38388;</span><span class="module-card-side">&#127919;</span></button>
+      </div>
+    </div>
+
+    <div class="section-block home-panel">
+      <div class="section-title section-title-rose">&#35748;&#35782;&#20154;&#27665;&#24065; <span class="title-age">(&#36866;&#21512;5-8&#23681;&#23567;&#26379;&#21451;)</span></div>
+      <div class="module-grid home-module-grid">
+        <button class="module-card module-card-rose home-module-card" type="button" onclick="openMoneyModule('note')"><span class="module-card-label">&#31080;&#26679;&#35748;&#37329;&#39069;</span><span class="module-card-side">&#128184;</span></button>
+        <button class="module-card module-card-rose home-module-card" type="button" onclick="openMoneyModule('pick')"><span class="module-card-label">&#37329;&#39069;&#36873;&#31080;&#26679;</span><span class="module-card-side">&#128341;</span></button>
+        <button class="module-card module-card-rose home-module-card" type="button" onclick="openMoneyModule('unit')"><span class="module-card-label">&#21333;&#20301;&#25442;&#31639;</span><span class="module-card-side">&#127919;</span></button>
+        <button class="module-card module-card-rose home-module-card" type="button" onclick="openMoneyModule('shop')"><span class="module-card-label">&#23567;&#23567;&#33829;&#19994;&#21592;</span><span class="module-card-side">&#129504;</span></button>
+      </div>
+    </div>
+
+    <button class="rec-btn">&#25512;&#33616;&#32473;&#22909;&#26379;&#21451;</button>
+  </div>
+
+  <div id="page-numobj" class="page">
+    <div class="nav-bar">
+      <div class="nav-back" onclick="goTo('home')">&#8592;</div>
+      <div class="nav-title">鏁扮墿瀵瑰簲</div>
+      <div class="nav-right"></div>
+    </div>
+    <div class="score-bar">
+      <div class="score-item"><b id="numobj-correct">0</b>绛斿</div>
+      <div class="score-item"><b id="numobj-streak">0</b>杩炲</div>
+      <div class="score-item"><b id="numobj-total">0</b>鎬婚</div>
+    </div>
+    <div class="game-area">
+      <div id="numobj-display" class="game-area-inner"></div>
+    </div>
+    <div class="section-block">
+      <div class="numobj-tab">
+        <div class="numobj-tab-btn active" onclick="setNumobjRange(this,1,10)">1-10</div>
+        <div class="numobj-tab-btn" onclick="setNumobjRange(this,11,20)">11-20</div>
+      </div>
+      <div class="num-grid" id="numobj-grid"></div>
+      <div class="helper-copy">鐐瑰嚮鏁板瓧锛岀湅鐪嬪搴旀暟閲忕殑鍥惧舰锛屽府鍔╁瀛愬缓绔嬧€滄暟鈥濆拰鈥滈噺鈥濈殑鑱旂郴銆</div>
+    </div>
+    <button class="rec-btn">鎺ㄨ崘缁欏ソ鏈嬪弸</button>
+  </div>
+
+  <div id="page-count" class="page">
+    <div class="nav-bar">
+      <div class="nav-back" onclick="goTo('home')">&#8592;</div>
+      <div class="nav-title">鏁颁竴鏁</div>
+      <div class="nav-right"></div>
+    </div>
+    <div class="score-bar">
+      <div class="score-item"><b id="count-correct">0</b>绛斿</div>
+      <div class="score-item"><b id="count-streak">0</b>杩炲</div>
+      <div class="score-item"><b id="count-total">0</b>鎬婚</div>
+    </div>
+    <div class="game-area">
+      <div id="count-display" class="game-area-inner"></div>
+    </div>
+    <div class="answer-area">
+      <div class="answer-label" id="count-answer-label">绛旀</div>
+      <div class="answer-box" id="count-answer-box"></div>
+    </div>
+    <div class="section-block">
+      <div class="level-tabs count-mode-tabs">
+        <div class="level-tab active" id="count-mode-input-tab" onclick="setCountPlayMode('input', this)">鐪嬪浘鏁版暟</div>
+        <div class="level-tab" id="count-mode-tap-tab" onclick="setCountPlayMode('tap', this)">鐐逛竴鐐规暟</div>
+      </div>
+      <div class="level-tabs" id="count-level-tabs">
+        <div class="level-tab active" onclick="setCountLevel(this,1,5)">鍏ラ棬</div>
+        <div class="level-tab" onclick="setCountLevel(this,1,10)">绠€鍗</div>
+        <div class="level-tab" onclick="setCountLevel(this,2,10,'group2')">2涓竴缁</div>
+        <div class="level-tab" onclick="setCountLevel(this,5,50,'group5')">5涓竴缁</div>
+        <div class="level-tab" onclick="setCountLevel(this,10,100,'group10')">10涓竴缁</div>
+      </div>
+      <div class="numpad" id="count-numpad">
+        <button class="numpad-btn" onclick="countInput(1)">1</button>
+        <button class="numpad-btn" onclick="countInput(2)">2</button>
+        <button class="numpad-btn" onclick="countInput(3)">3</button>
+        <button class="numpad-btn" onclick="countInput(4)">4</button>
+        <button class="numpad-btn" onclick="countInput(5)">5</button>
+        <button class="numpad-btn" onclick="countInput(6)">6</button>
+        <button class="numpad-btn" onclick="countInput(7)">7</button>
+        <button class="numpad-btn" onclick="countInput(8)">8</button>
+        <button class="numpad-btn" onclick="countInput(9)">9</button>
+        <button class="numpad-btn" onclick="countInput(0)">0</button>
+        <button class="numpad-btn clear-btn" onclick="countClear()">娓呯┖</button>
+      </div>
+      <div class="helper-copy" id="count-helper-copy">鍏堢湅鐪嬩竴鍏辨湁澶氬皯涓紝鍐嶈緭鍏ョ瓟妗堛€</div>
+    </div>
+    <button class="rec-btn">鎺ㄨ崘缁欏ソ鏈嬪弸</button>
+  </div>
+
+  <div id="page-compare" class="page">
+    <div class="nav-bar">
+      <div class="nav-back" onclick="goTo('home')">&#8592;</div>
+      <div class="nav-title">鏁板瓧澶у皬</div>
+      <div class="nav-right"></div>
+    </div>
+    <div class="score-bar">
+      <div class="score-item"><b id="cmp-correct">0</b>绛斿</div>
+      <div class="score-item"><b id="cmp-streak">0</b>杩炲</div>
+      <div class="score-item"><b id="cmp-total">0</b>鎬婚</div>
+    </div>
+    <div class="game-area compare-card">
+      <div id="cmp-left" class="compare-side"></div>
+      <div class="compare-divider">
+        <div class="answer-box-mid" id="cmp-symbol-box">?</div>
+      </div>
+      <div id="cmp-right" class="compare-side"></div>
+    </div>
+    <div class="section-block">
+      <div class="level-tabs">
+        <div class="level-tab active" onclick="setCmpLevel(this,1,10)">闈掗摐</div>
+        <div class="level-tab" onclick="setCmpLevel(this,1,20)">鐧介摱</div>
+        <div class="level-tab" onclick="setCmpLevel(this,1,50)">閽荤煶</div>
+        <div class="level-tab" onclick="setCmpLevel(this,1,100)">鐜嬭€</div>
+      </div>
+      <div class="symbol-grid">
+        <button class="symbol-btn sym-lt" onclick="compareAnswer('<')">&lt;</button>
+        <button class="symbol-btn sym-eq" onclick="compareAnswer('=')">=</button>
+        <button class="symbol-btn sym-gt" onclick="compareAnswer('>')">&gt;</button>
+      </div>
+    </div>
+    <button class="rec-btn">鎺ㄨ崘缁欏ソ鏈嬪弸</button>
+  </div>
+
+  <div id="page-fill" class="page">
+    <div class="nav-bar">
+      <div class="nav-back" onclick="goTo('home')">&#8592;</div>
+      <div class="nav-title">鏁板瓧濉┖</div>
+      <div class="nav-right"></div>
+    </div>
+    <div class="score-bar">
+      <div class="score-item"><b id="fill-correct">0</b>绛斿</div>
+      <div class="score-item"><b id="fill-streak">0</b>杩炲</div>
+      <div class="score-item"><b id="fill-total">0</b>鎬婚</div>
+    </div>
+    <div class="game-area fill-card">
+      <div class="fill-boxes" id="fill-sequence"></div>
+    </div>
+    <div class="section-block">
+      <div class="level-tabs">
+        <div class="level-tab active" onclick="setFillLevel(this,'bronze')">闈掗摐</div>
+        <div class="level-tab" onclick="setFillLevel(this,'silver')">鐧介摱</div>
+        <div class="level-tab" onclick="setFillLevel(this,'plat')">閾傞噾</div>
+        <div class="level-tab" onclick="setFillLevel(this,'diamond')">閽荤煶</div>
+        <div class="level-tab" onclick="setFillLevel(this,'king')">鐜嬭€</div>
+      </div>
+      <div class="num-chars" id="fill-choices"></div>
+      <button class="numpad-btn clear-btn fill-clear" onclick="fillClear()">娓呯┖</button>
+    </div>
+    <button class="rec-btn">鎺ㄨ崘缁欏ソ鏈嬪弸</button>
+  </div>
+
+  <div id="page-stage2-arith" class="page">
+    <div class="nav-bar stage2-nav">
+      <div class="nav-back" onclick="goTo('home')">&#8592;</div>
+      <div class="nav-title" id="stage2-arith-title">10浠ュ唴鐨勫姞娉</div>
+      <div class="nav-right"></div>
+    </div>
+    <div class="stage2-shell">
+      <div class="stage2-card">
+        <div class="stage2-card-head">
+          <div class="stage2-hint-label">鎻愮ず寮€鍏</div>
+          <button id="stage2-arith-hint" class="hint-switch on" onclick="toggleStage2ArithmeticHint()">
+            <span class="hint-switch-track"></span>
+            <span class="hint-switch-thumb"></span>
+          </button>
+        </div>
+        <div id="stage2-story-copy" class="stage2-story-copy"></div>
+        <div id="stage2-arith-board" class="stage2-board"></div>
+        <div class="stage2-action-row">
+          <div id="stage2-step-copy" class="stage2-step-copy"></div>
+          <button id="stage2-action-btn" class="stage2-action-btn" type="button" onclick="playStage2ArithmeticAction()"></button>
+        </div>
+      </div>
+
+      <div class="stage2-card stage2-equation-card">
+        <div class="equation-row">
+          <div class="equation-box" id="stage2-left-value">5</div>
+          <div class="equation-operator" id="stage2-operator">+</div>
+          <div class="equation-box" id="stage2-right-value">5</div>
+          <div class="equation-operator">=</div>
+          <div class="equation-box answer" id="stage2-answer-box"></div>
+        </div>
+      </div>
+
+      <div class="stage2-card">
+        <div class="numpad stage2-numpad">
+          <button class="numpad-btn" onclick="stage2InputDigit(1)">1</button>
+          <button class="numpad-btn" onclick="stage2InputDigit(2)">2</button>
+          <button class="numpad-btn" onclick="stage2InputDigit(3)">3</button>
+          <button class="numpad-btn" onclick="stage2InputDigit(4)">4</button>
+          <button class="numpad-btn" onclick="stage2InputDigit(5)">5</button>
+          <button class="numpad-btn" onclick="stage2InputDigit(6)">6</button>
+          <button class="numpad-btn" onclick="stage2InputDigit(7)">7</button>
+          <button class="numpad-btn" onclick="stage2InputDigit(8)">8</button>
+          <button class="numpad-btn" onclick="stage2InputDigit(9)">9</button>
+          <button class="numpad-btn" onclick="stage2InputDigit(0)">0</button>
+          <button class="numpad-btn clear-btn stage2-clear" onclick="stage2ClearInput()">娓呯┖</button>
+        </div>
+      </div>
+    </div>
+    <button class="rec-btn">鎺ㄨ崘缁欏ソ鏈嬪弸</button>
+  </div>
+
+  <div id="page-stage2-tree" class="page">
+    <div class="nav-bar stage2-nav">
+      <div class="nav-back" onclick="goTo('home')">&#8592;</div>
+      <div class="nav-title" id="stage2-tree-title">鏁扮殑鍚堟垚</div>
+      <div class="nav-right"></div>
+    </div>
+    <div class="stage2-shell">
+      <div class="stage2-card stage2-tree-card">
+        <div class="stage2-card-head">
+          <div class="stage2-hint-label">鎻愮ず寮€鍏</div>
+          <button id="stage2-tree-hint" class="hint-switch on" onclick="toggleStage2TreeHint()">
+            <span class="hint-switch-track"></span>
+            <span class="hint-switch-thumb"></span>
+          </button>
+        </div>
+        <div id="stage2-tree-board" class="stage2-tree-board"></div>
+      </div>
+
+      <div class="stage2-card">
+        <div class="stage2-level-tabs">
+          <button id="stage2-tree-tab-5" class="stage2-level-tab active" onclick="setStage2TreeLimit(5)">5浠ュ唴</button>
+          <button id="stage2-tree-tab-10" class="stage2-level-tab" onclick="setStage2TreeLimit(10)">10浠ュ唴</button>
+        </div>
+        <div class="numpad stage2-numpad">
+          <button class="numpad-btn" onclick="stage2TreeInputDigit(1)">1</button>
+          <button class="numpad-btn" onclick="stage2TreeInputDigit(2)">2</button>
+          <button class="numpad-btn" onclick="stage2TreeInputDigit(3)">3</button>
+          <button class="numpad-btn" onclick="stage2TreeInputDigit(4)">4</button>
+          <button class="numpad-btn" onclick="stage2TreeInputDigit(5)">5</button>
+          <button class="numpad-btn" onclick="stage2TreeInputDigit(6)">6</button>
+          <button class="numpad-btn" onclick="stage2TreeInputDigit(7)">7</button>
+          <button class="numpad-btn" onclick="stage2TreeInputDigit(8)">8</button>
+          <button class="numpad-btn" onclick="stage2TreeInputDigit(9)">9</button>
+          <button class="numpad-btn" onclick="stage2TreeInputDigit(0)">0</button>
+          <button class="numpad-btn clear-btn stage2-clear" onclick="stage2TreeClearInput()">娓呯┖</button>
+        </div>
+      </div>
+    </div>
+    <button class="rec-btn">鎺ㄨ崘缁欏ソ鏈嬪弸</button>
+  </div>
+
+  <div id="page-stage3" class="page">
+    <div class="nav-bar stage2-nav">
+      <div class="nav-back" onclick="goTo('home')">&#8592;</div>
+      <div class="nav-title" id="stage3-title">10鐨勫垎瑙</div>
+      <div class="nav-right"></div>
+    </div>
+    <div class="stage2-shell">
+      <div class="stage2-card stage3-card">
+        <div class="stage2-card-head">
+          <div class="stage2-hint-label">鎻愮ず寮€鍏</div>
+          <button id="stage3-hint" class="hint-switch on" onclick="toggleStage3Hint()">
+            <span class="hint-switch-track"></span>
+            <span class="hint-switch-thumb"></span>
+          </button>
+        </div>
+        <div id="stage3-board" class="stage3-board"></div>
+      </div>
+
+      <div id="stage3-equation-card" class="stage2-card stage2-equation-card"></div>
+
+      <div id="stage3-tabs-card" class="stage2-card" style="display:none;">
+        <div class="stage3-mode-tabs">
+          <button id="stage3-tab-subtract" class="stage2-level-tab active" onclick="setStage3TenArithMode('subtract')">10鍑忎釜浣嶆暟</button>
+          <button id="stage3-tab-add" class="stage2-level-tab" onclick="setStage3TenArithMode('add')">10鍔犱釜浣嶆暟</button>
+        </div>
+        <div class="numpad stage2-numpad">
+          <button class="numpad-btn" onclick="stage3InputDigit(1)">1</button>
+          <button class="numpad-btn" onclick="stage3InputDigit(2)">2</button>
+          <button class="numpad-btn" onclick="stage3InputDigit(3)">3</button>
+          <button class="numpad-btn" onclick="stage3InputDigit(4)">4</button>
+          <button class="numpad-btn" onclick="stage3InputDigit(5)">5</button>
+          <button class="numpad-btn" onclick="stage3InputDigit(6)">6</button>
+          <button class="numpad-btn" onclick="stage3InputDigit(7)">7</button>
+          <button class="numpad-btn" onclick="stage3InputDigit(8)">8</button>
+          <button class="numpad-btn" onclick="stage3InputDigit(9)">9</button>
+          <button class="numpad-btn" onclick="stage3InputDigit(0)">0</button>
+          <button class="numpad-btn clear-btn stage2-clear" onclick="stage3ClearInput()">娓呯┖</button>
+        </div>
+      </div>
+
+      <div id="stage3-input-card" class="stage2-card">
+        <div class="numpad stage2-numpad">
+          <button class="numpad-btn" onclick="stage3InputDigit(1)">1</button>
+          <button class="numpad-btn" onclick="stage3InputDigit(2)">2</button>
+          <button class="numpad-btn" onclick="stage3InputDigit(3)">3</button>
+          <button class="numpad-btn" onclick="stage3InputDigit(4)">4</button>
+          <button class="numpad-btn" onclick="stage3InputDigit(5)">5</button>
+          <button class="numpad-btn" onclick="stage3InputDigit(6)">6</button>
+          <button class="numpad-btn" onclick="stage3InputDigit(7)">7</button>
+          <button class="numpad-btn" onclick="stage3InputDigit(8)">8</button>
+          <button class="numpad-btn" onclick="stage3InputDigit(9)">9</button>
+          <button class="numpad-btn" onclick="stage3InputDigit(0)">0</button>
+          <button class="numpad-btn clear-btn stage2-clear" onclick="stage3ClearInput()">娓呯┖</button>
+        </div>
+      </div>
+    </div>
+    <button class="rec-btn">鎺ㄨ崘缁欏ソ鏈嬪弸</button>
+  </div>
+
+  <div id="page-time" class="page">
+    <div class="nav-bar">
+      <div class="nav-back" onclick="goTo('home')">&#8592;</div>
+      <div class="nav-title" id="time-title">璁よ瘑鏃堕棿</div>
+      <div class="nav-right"></div>
+    </div>
+
+    <div class="time-shell">
+      <div class="time-board-card">
+        <div class="time-clock-wrap">
+          <div id="time-clock" class="time-clock">
+            <div id="time-minute-labels" class="time-minute-labels"></div>
+            <div id="time-hour-labels" class="time-hour-labels"></div>
+            <div id="time-tick-layer" class="time-tick-layer"></div>
+            <div id="time-hour-hand" class="time-hand time-hand-hour"></div>
+            <div id="time-minute-hand" class="time-hand time-hand-minute"></div>
+            <div class="time-center-dot"></div>
+          </div>
+
+          <div class="time-side-toggles">
+            <button id="time-minute-toggle" class="time-toggle" type="button" onclick="toggleTimeHint('minute')">
+              <span class="time-toggle-label">M:</span>
+              <span class="time-toggle-check">&#10003;</span>
+              <span class="time-toggle-box"></span>
+            </button>
+            <button id="time-hour-toggle" class="time-toggle" type="button" onclick="toggleTimeHint('hour')">
+              <span class="time-toggle-label">H:</span>
+              <span class="time-toggle-check">&#10003;</span>
+              <span class="time-toggle-box"></span>
+            </button>
+          </div>
+        </div>
+
+        <div class="time-answer-strip">
+          <button id="time-hour-box" class="time-answer-box active" type="button" onclick="setTimeFocus('hour')">鏃</button>
+          <button id="time-minute-box" class="time-answer-box" type="button" onclick="setTimeFocus('minute')">鍒</button>
+        </div>
+      </div>
+
+      <div class="section-block time-panel-card">
+        <div class="time-mode-tabs">
+          <button id="time-tab-hour" class="time-mode-tab" type="button" onclick="openTimeModule('hour')">鏁寸偣</button>
+          <button id="time-tab-half" class="time-mode-tab" type="button" onclick="openTimeModule('half')">鍗婄偣</button>
+          <button id="time-tab-five" class="time-mode-tab" type="button" onclick="openTimeModule('five')">澶ф牸鏃堕棿</button>
+          <button id="time-tab-random" class="time-mode-tab" type="button" onclick="openTimeModule('random')">闅忔満鏃堕棿</button>
+        </div>
+
+        <div class="numpad time-numpad">
+          <button class="numpad-btn" onclick="timeInputDigit(1)">1</button>
+          <button class="numpad-btn" onclick="timeInputDigit(2)">2</button>
+          <button class="numpad-btn" onclick="timeInputDigit(3)">3</button>
+          <button class="numpad-btn" onclick="timeInputDigit(4)">4</button>
+          <button class="numpad-btn" onclick="timeInputDigit(5)">5</button>
+          <button class="numpad-btn" onclick="timeInputDigit(6)">6</button>
+          <button class="numpad-btn" onclick="timeInputDigit(7)">7</button>
+          <button class="numpad-btn" onclick="timeInputDigit(8)">8</button>
+          <button class="numpad-btn" onclick="timeInputDigit(9)">9</button>
+          <button class="numpad-btn" onclick="timeInputDigit(0)">0</button>
+          <button class="numpad-btn clear-btn time-clear" onclick="timeClearInput()">娓呯┖</button>
+        </div>
+      </div>
+
+      <div class="time-tips">
+        <p>* 寤鸿鍦ㄦ墜鏈轰娇鐢紝浠ヨ幏寰楁渶浣虫樉绀烘晥锟?/p>
+        <p>* Tip: 鏁寸偣鏃讹紝鍒嗛挓鏁颁负 0</p>
+        <p id="time-mode-tip">* 褰撳墠涓烘暣鐐圭粌涔狅紝璇峰厛瑙傚療鍒嗛拡鏄笉鏄寚锟?12</p>
+      </div>
+    </div>
+
+    <button class="rec-btn">鎺ㄨ崘缁欏ソ鏈嬪弸</button>
+  </div>
+
+  <div id="page-money" class="page">
+    <div class="nav-bar">
+      <div class="nav-back" onclick="goTo('home')">&#8592;</div>
+      <div class="nav-title" id="money-title">璁よ瘑浜烘皯甯</div>
+      <div class="nav-right"></div>
+    </div>
+
+    <div class="score-bar">
+      <div class="score-item"><b id="money-correct">0</b>绛斿</div>
+      <div class="score-item"><b id="money-streak">0</b>杩炲</div>
+      <div class="score-item"><b id="money-total">0</b>鎬婚</div>
+    </div>
+
+    <div class="money-shell">
+      <div class="money-board-card">
+        <div class="money-mode-tabs">
+          <button id="money-tab-note" class="money-mode-tab" type="button" onclick="openMoneyModule('note')">绁ㄦ牱璁ら噾棰</button>
+          <button id="money-tab-pick" class="money-mode-tab" type="button" onclick="openMoneyModule('pick')">閲戦閫夌エ鏍</button>
+          <button id="money-tab-unit" class="money-mode-tab" type="button" onclick="openMoneyModule('unit')">鍗曚綅鎹㈢畻</button>
+          <button id="money-tab-shop" class="money-mode-tab" type="button" onclick="openMoneyModule('shop')">灏忓皬钀ヤ笟鍛</button>
+        </div>
+
+        <div id="money-question-title" class="money-question-title">鐪嬬エ鏍凤紝璇撮噾棰</div>
+        <div id="money-board" class="money-board"></div>
+
+        <div id="money-answer-strip" class="money-answer-strip">
+          <button id="money-yuan-box" class="money-answer-box active" type="button" onclick="setMoneyFocus('yuan')">鍏</button>
+          <button id="money-jiao-box" class="money-answer-box" type="button" onclick="setMoneyFocus('jiao')">瑙</button>
+        </div>
+
+        <div id="money-single-answer-wrap" class="money-single-answer-wrap">
+          <button id="money-single-box" class="money-answer-box money-answer-box-single active" type="button" onclick="setMoneyFocus('single')">?</button>
+        </div>
+
+        <div id="money-choice-grid" class="money-choice-grid"></div>
+      </div>
+
+      <div id="money-keypad-card" class="section-block money-panel-card">
+        <div class="numpad money-numpad">
+          <button class="numpad-btn" onclick="moneyInputDigit(1)">1</button>
+          <button class="numpad-btn" onclick="moneyInputDigit(2)">2</button>
+          <button class="numpad-btn" onclick="moneyInputDigit(3)">3</button>
+          <button class="numpad-btn" onclick="moneyInputDigit(4)">4</button>
+          <button class="numpad-btn" onclick="moneyInputDigit(5)">5</button>
+          <button class="numpad-btn" onclick="moneyInputDigit(6)">6</button>
+          <button class="numpad-btn" onclick="moneyInputDigit(7)">7</button>
+          <button class="numpad-btn" onclick="moneyInputDigit(8)">8</button>
+          <button class="numpad-btn" onclick="moneyInputDigit(9)">9</button>
+          <button class="numpad-btn" onclick="moneyInputDigit(0)">0</button>
+          <button class="numpad-btn clear-btn money-clear" onclick="moneyClearInput()">娓呯┖</button>
+        </div>
+      </div>
+
+      <div class="money-tips">
+        <p>* 浜烘皯甯侀噷 10 锟?= 1 锟?/p>
+        <p id="money-mode-tip">* 鍏堣娓呯エ鏍凤紝鍐嶈鍑烘槸澶氬皯鍏冨灏戣</p>
+      </div>
+    </div>
+
+    <button class="rec-btn">鎺ㄨ崘缁欏ソ鏈嬪弸</button>
+  </div>
+
+  <!-- 璁よ瘑鍥惧舰 -->
+  <div id="page-shape" class="page">
+    <div class="nav-bar">
+      <div class="nav-back" onclick="goTo('home')">&#8592;</div>
+      <div class="nav-title">璁よ瘑鍥惧舰</div>
+      <div class="nav-right"></div>
+    </div>
+    <div class="score-bar">
+      <div class="score-item"><b id="shape-correct">0</b>绛斿</div>
+      <div class="score-item"><b id="shape-streak">0</b>杩炲</div>
+      <div class="score-item"><b id="shape-total">0</b>鎬婚</div>
+    </div>
+    <div class="game-area shape-card">
+      <div id="shape-display" class="game-area-inner"></div>
+    </div>
+    <div class="section-block">
+      <div class="level-tabs">
+        <div class="level-tab active" onclick="setShapeLevel('basic')">鍩虹褰㈢姸</div>
+        <div class="level-tab" onclick="setShapeLevel('advanced')">杩涢樁褰㈢姸</div>
+        <div class="level-tab" onclick="setShapeLevel('realworld')">鐢熸椿鐗╁搧</div>
+      </div>
+      <div class="choice-grid" id="shape-choices"></div>
+    </div>
+    <button class="rec-btn">鎺ㄨ崘缁欏ソ鏈嬪弸</button>
+  </div>
+
+  <!-- 鎵捐锟?-->
+  <div id="page-pattern" class="page">
+    <div class="nav-bar">
+      <div class="nav-back" onclick="goTo('home')">&#8592;</div>
+      <div class="nav-title">鎵捐寰</div>
+      <div class="nav-right"></div>
+    </div>
+    <div class="score-bar">
+      <div class="score-item"><b id="pattern-correct">0</b>绛斿</div>
+      <div class="score-item"><b id="pattern-streak">0</b>杩炲</div>
+      <div class="score-item"><b id="pattern-total">0</b>鎬婚</div>
+    </div>
+    <div class="game-area pattern-card">
+      <div class="pattern-sequence" id="pattern-sequence"></div>
+    </div>
+    <div class="section-block">
+      <div class="level-tabs">
+        <div class="level-tab active" onclick="setPatternLevel('AB')">ABAB</div>
+        <div class="level-tab" onclick="setPatternLevel('ABC')">ABC</div>
+        <div class="level-tab" onclick="setPatternLevel('AABB')">AABB</div>
+      </div>
+      <div class="choice-grid" id="pattern-choices"></div>
+    </div>
+    <button class="rec-btn">鎺ㄨ崘缁欏ソ鏈嬪弸</button>
+  </div>
+
+  <!-- 瀛︿細鍒嗙被 -->
+  <div id="page-classify" class="page">
+    <div class="nav-bar">
+      <div class="nav-back" onclick="goTo('home')">&#8592;</div>
+      <div class="nav-title">瀛︿細鍒嗙被</div>
+      <div class="nav-right"></div>
+    </div>
+    <div class="score-bar">
+      <div class="score-item"><b id="classify-correct">0</b>绛斿</div>
+      <div class="score-item"><b id="classify-streak">0</b>杩炲</div>
+      <div class="score-item"><b id="classify-total">0</b>鎬婚</div>
+    </div>
+    <div class="game-area classify-card">
+      <div id="classify-items" class="classify-items-area"></div>
+      <div id="classify-baskets" class="classify-baskets-area"></div>
+    </div>
+    <div class="section-block">
+      <div class="level-tabs">
+        <div class="level-tab active" onclick="setClassifyLevel('color')">鎸夐鑹</div>
+        <div class="level-tab" onclick="setClassifyLevel('shape')">鎸夊舰鐘</div>
+        <div class="level-tab" onclick="setClassifyLevel('type')">鎸夌绫</div>
+      </div>
+      <div class="helper-copy">璇风偣鍑荤墿鍝侊紝鍐嶇偣鍑诲搴旂殑妗嗘杩涜鍒嗙被銆</div>
+    </div>
+    <button class="rec-btn">鎺ㄨ崘缁欏ソ鏈嬪弸</button>
+  </div>
+
+  <!-- 绌洪棿鏂逛綅 -->
+  <div id="page-space" class="page">
+    <div class="nav-bar">
+      <div class="nav-back" onclick="goTo('home')">&#8592;</div>
+      <div class="nav-title">绌洪棿鏂逛綅</div>
+      <div class="nav-right"></div>
+    </div>
+    <div class="score-bar">
+      <div class="score-item"><b id="space-correct">0</b>绛斿</div>
+      <div class="score-item"><b id="space-streak">0</b>杩炲</div>
+      <div class="score-item"><b id="space-total">0</b>鎬婚</div>
+    </div>
+    <div class="game-area space-card">
+      <div id="space-question" class="question-title" style="text-align:center; font-size:1.2rem; margin-bottom:10px;"></div>
+      <div id="space-scene" class="space-scene-area"></div>
+    </div>
+    <div class="section-block">
+      <div class="level-tabs">
+        <div class="level-tab active" onclick="setSpaceLevel('updown')">涓婁笅</div>
+        <div class="level-tab" onclick="setSpaceLevel('inout')">閲屽</div>
+        <div class="level-tab" onclick="setSpaceLevel('leftright')">宸﹀彸</div>
+      </div>
+      <div class="choice-grid" id="space-choices"></div>
+    </div>
+    <button class="rec-btn">鎺ㄨ崘缁欏ソ鏈嬪弸</button>
+  </div>
+
+  <!-- 鎺掓帓锟?-->
+  <div id="page-order" class="page">
+    <div class="nav-bar">
+      <div class="nav-back" onclick="goTo('home')">&#8592;</div>
+      <div class="nav-title">鎺掓帓搴</div>
+      <div class="nav-right"></div>
+    </div>
+    <div class="score-bar">
+      <div class="score-item"><b id="order-correct">0</b>绛斿</div>
+      <div class="score-item"><b id="order-streak">0</b>杩炲</div>
+      <div class="score-item"><b id="order-total">0</b>鎬婚</div>
+    </div>
+    <div class="game-area order-card">
+      <div id="order-question" class="question-title" style="text-align:center; font-size:1.2rem; margin-bottom:10px;">璇蜂粠灏忓埌澶ф帓搴</div>
+      <div id="order-slots" class="order-slots-area" style="display:flex; justify-content:center; gap:10px; margin-bottom:20px;"></div>
+    </div>
+    <div class="section-block">
+      <div class="level-tabs">
+        <div class="level-tab active" onclick="setOrderLevel('size')">姣斿ぇ灏</div>
+        <div class="level-tab" onclick="setOrderLevel('length')">姣旈暱鐭</div>
+        <div class="level-tab" onclick="setOrderLevel('height')">姣旈珮鐭</div>
+      </div>
+      <div id="order-items" class="order-items-area" style="display:flex; justify-content:center; gap:15px; flex-wrap:wrap;"></div>
+    </div>
+    <button class="rec-btn">鎺ㄨ崘缁欏ソ鏈嬪弸</button>
+  </div>
+
+  <div id="page-hundred" class="page">
+    <div class="nav-bar">
+      <div class="nav-back" onclick="goTo('home')">&#8592;</div>
+      <div class="nav-title">鐧炬暟鏉</div>
+      <div class="nav-right"></div>
+    </div>
+    <div class="score-bar">
+      <div class="score-item"><b id="hundred-correct">0</b>绛斿</div>
+      <div class="score-item"><b id="hundred-streak">0</b>杩炲</div>
+      <div class="score-item"><b id="hundred-total">0</b>鎬婚</div>
+    </div>
+
+    <div class="hundred-shell">
+      <div class="hundred-panel">
+        <div id="hundred-question" class="hundred-question">璺熺潃鐧炬暟鏉夸粠 1 鏁板埌 100</div>
+        <div id="hundred-subcopy" class="hundred-subcopy">鐐瑰嚮寮€濮嬶紝鏁板瓧浼氭寜椤哄簭浜捣鏉ワ紝閫傚悎杈规寚杈硅銆</div>
+
+        <div id="hundred-board" class="hundred-board"></div>
+
+        <div class="hundred-action-row">
+          <button id="hundred-action-btn" class="hundred-action-btn" type="button" onclick="runHundredAction()">寮€濮嬬粌涔</button>
+          <div id="hundred-legend" class="hundred-legend">鍚屼竴琛岄€氬父鐩稿樊 1锛屽悓涓€鍒楅€氬父鐩稿樊 10銆</div>
+        </div>
+      </div>
+
+      <div class="hundred-panel">
+        <div id="hundred-options" class="hundred-options"></div>
+        <div id="hundred-helper" class="helper-copy">鍏堣瀵熶綅缃紝鍐嶈鍑虹瓟妗堬紝璁╁瀛愭妸鈥滄暟銆佷綅銆佸叧绯烩€濊仈绯昏捣鏉ャ€</div>
+      </div>
+    </div>
+
+    <button class="rec-btn">鎺ㄨ崘缁欏ソ鏈嬪弸</button>
+  </div>
+
+  <div id="page-abacus" class="page">
+    <div class="nav-bar">
+      <div class="nav-back" onclick="goTo('home')">&#8592;</div>
+      <div class="nav-title">绠楃洏</div>
+      <div class="nav-right"></div>
+    </div>
+    <div class="score-bar">
+      <div class="score-item"><b id="abacus-correct">0</b>绛斿</div>
+      <div class="score-item"><b id="abacus-streak">0</b>杩炲</div>
+      <div class="score-item"><b id="abacus-total">0</b>鎬婚</div>
+    </div>
+
+    <div class="abacus-shell">
+      <div class="abacus-panel">
+        <div id="abacus-modes" class="abacus-modes"></div>
+      </div>
+
+      <div class="abacus-panel">
+        <div id="abacus-question" class="abacus-question">鐪嬩竴鐪嬬畻鐩樹笂琛ㄧず鐨勬槸鍑狅紵</div>
+        <div id="abacus-subcopy" class="abacus-subcopy">鍏堣鐝犲瓙鐨勭姸鎬侊紝鍐嶈鍑烘暟瀛楋紝璁┾€滅彔鈥濃€滄暟鈥濃€滀綅鍊尖€濊繛璧锋潵銆</div>
+        <div id="abacus-sequence" class="abacus-sequence"></div>
+        <div id="abacus-board" class="abacus-board"></div>
+
+        <div class="abacus-action-row">
+          <button id="abacus-action-btn" class="abacus-action-btn" type="button" onclick="runAbacusAction()">鎹竴棰</button>
+          <button id="abacus-reset-btn" class="abacus-reset-btn" type="button" onclick="resetAbacusBoard()">绠楃洏娓呴浂</button>
+          <div id="abacus-legend" class="abacus-legend">涓婄彔闈犳璁?5锛屼笅鐝犻潬姊佹瘡棰楄 1銆</div>
+        </div>
+      </div>
+
+      <div class="abacus-panel">
+        <div id="abacus-options" class="abacus-options"></div>
+        <div id="abacus-helper" class="helper-copy">寮曞瀛╁瓙涓€杈规嫧鐝犱竴杈硅锛氳繖鏄嚑銆佹€庝箞鎷ㄣ€佽繕鑳芥€庝箞鏁般€</div>
+      </div>
+    </div>
+
+    <button class="rec-btn">鎺ㄨ崘缁欏ソ鏈嬪弸</button>
+  </div>
+
+  <script src="js/core.js"></script>
+  <script src="js/learning.js"></script>
+  <script src="js/modules/numobj.js"></script>
+  <script src="js/modules/count.js"></script>
+  <script src="js/modules/compare.js"></script>
+  <script src="js/modules/fill.js"></script>
+  <script src="js/modules/stage2.js"></script>
+  <script src="js/modules/stage3.js"></script>
+  <script src="js/modules/time.js"></script>
+  <script src="js/modules/money.js"></script>
+  <script src="js/modules/shape.js"></script>
+  <script src="js/modules/pattern.js"></script>
+  <script src="js/modules/classify.js"></script>
+  <script src="js/modules/space.js"></script>
+  <script src="js/modules/order.js"></script>
+  <script src="js/modules/hundred.js"></script>
+  <script src="js/modules/abacus.js"></script>
+  <script src="js/modules/estimate.js"></script>
+  <script src="js/modules/ordinal.js"></script>
+  <script src="js/modules/maketen.js"></script>
+</body>
+</html>
